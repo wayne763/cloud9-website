@@ -1,0 +1,115 @@
+---
+const pmsLinks = [
+  { name: 'Booking Engine', href: '/pms/booking-engine' },
+  { name: 'Channel Manager', href: '/pms/channel-manager' },
+  { name: 'Front Desk Manager', href: '/pms/front-desk-manager' },
+  { name: 'Rate Manager', href: '/pms/rate-manager' },
+  { name: 'Payment Gateway Partners', href: '/pms/payment-gateways' },
+  { name: 'OTA Partners', href: '/pms/ota-partners' },
+];
+---
+
+<header class="bg-white border-b border-slate-200 sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-20">
+      <!-- Brand Logo / Title -->
+      <a href="/" class="flex items-center gap-2">
+        <span class="text-2xl font-extrabold tracking-tight text-sky-700">
+          Cloud 9 <span class="text-slate-800 font-semibold">Business Apps</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
+        <a href="/" class="hover:text-sky-600 transition">Home</a>
+        <a href="/websites" class="hover:text-sky-600 transition">Websites</a>
+
+        <!-- PMS Systems Dropdown -->
+        <div class="relative group">
+          <button type="button" class="flex items-center gap-1 hover:text-sky-600 transition py-2">
+            PMS Systems
+            <svg class="w-4 h-4 text-slate-400 group-hover:text-sky-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="absolute left-0 top-full w-64 bg-white border border-slate-200 rounded-xl shadow-lg py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150">
+            {pmsLinks.map((link) => (
+              <a
+                href={link.href}
+                class="block px-4 py-2.5 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-700"
+              >
+                {link.name}
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <a href="/pricing" class="hover:text-sky-600 transition">Pricing</a>
+        <a href="/portfolio" class="hover:text-sky-600 transition">Portfolio</a>
+        <a href="/contact" class="hover:text-sky-600 transition">Contact</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="hidden sm:flex items-center gap-3">
+        <a
+          href="https://www.cloud9businessapps.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-sm font-medium text-slate-600 hover:text-sky-700 px-3 py-2 rounded-lg border border-slate-200 hover:border-sky-300 transition"
+        >
+          PMS Login
+        </a>
+        <a
+          href="tel:+15874873672"
+          class="text-sm font-semibold bg-sky-600 text-white px-4 py-2.5 rounded-lg hover:bg-sky-700 transition shadow-sm"
+        >
+          (587) 487-3672
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        class="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100"
+        aria-label="Toggle menu"
+      >
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Dropdown Drawer -->
+  <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-6 py-4 space-y-3">
+    <a href="/" class="block font-medium text-slate-800 py-1">Home</a>
+    <a href="/websites" class="block font-medium text-slate-800 py-1">Websites</a>
+    <div class="pt-1 pb-2 border-y border-slate-100">
+      <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">PMS Systems</p>
+      <div class="space-y-2 pl-3">
+        {pmsLinks.map((link) => (
+          <a href={link.href} class="block text-sm text-slate-700 hover:text-sky-600">
+            {link.name}
+          </a>
+        ))}
+      </div>
+    </div>
+    <a href="/pricing" class="block font-medium text-slate-800 py-1">Pricing</a>
+    <a href="/portfolio" class="block font-medium text-slate-800 py-1">Portfolio</a>
+    <a href="/contact" class="block font-medium text-slate-800 py-1">Contact</a>
+    <div class="pt-2 flex flex-col gap-2">
+      <a href="tel:+15874873672" class="text-center font-semibold bg-sky-600 text-white py-2.5 rounded-lg">
+        Call (587) 487-3672
+      </a>
+    </div>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  btn?.addEventListener('click', () => {
+    menu?.classList.toggle('hidden');
+  });
+</script>
