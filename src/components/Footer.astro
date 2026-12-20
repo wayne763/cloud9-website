@@ -1,0 +1,47 @@
+---
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-20">
+  <div class="max-w-7xl mx-auto px-6 py-14 grid grid-cols-1 md:grid-cols-4 gap-10">
+    <!-- Company Summary -->
+    <div class="md:col-span-2">
+      <span class="text-xl font-bold text-white">Cloud 9 Business Apps Inc.</span>
+      <p class="mt-3 text-sm text-slate-400 max-w-md leading-relaxed">
+        Property Management Systems, Mobile-Friendly Websites, and Google Business Profile Optimization for independent hotels, motels, lodges, and B&Bs. No contracts—ever.
+      </p>
+      <p class="mt-4 text-sm font-semibold text-sky-400">
+        Call Us: <a href="tel:+15874873672" class="hover:underline">(587) 487-3672</a>
+      </p>
+    </div>
+
+    <!-- PMS Solutions -->
+    <div>
+      <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-3">PMS Systems</h3>
+      <ul class="space-y-2 text-sm text-slate-400">
+        <li><a href="/pms/booking-engine" class="hover:text-white">Booking Engine</a></li>
+        <li><a href="/pms/channel-manager" class="hover:text-white">Channel Manager</a></li>
+        <li><a href="/pms/front-desk-manager" class="hover:text-white">Front Desk Manager</a></li>
+        <li><a href="/pms/rate-manager" class="hover:text-white">Rate Manager</a></li>
+        <li><a href="/pms/ota-partners" class="hover:text-white">OTA Partners</a></li>
+      </ul>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-3">Company</h3>
+      <ul class="space-y-2 text-sm text-slate-400">
+        <li><a href="/websites" class="hover:text-white">Websites</a></li>
+        <li><a href="/pricing" class="hover:text-white">Pricing</a></li>
+        <li><a href="/portfolio" class="hover:text-white">Portfolio</a></li>
+        <li><a href="/contact" class="hover:text-white">Free Consultation / Demo</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-slate-800 py-6 px-6 text-center text-xs text-slate-500">
+    Copyright &copy; {currentYear} Cloud 9 Business Apps Inc. | All Rights Reserved |
+    <a href="/terms" class="hover:text-slate-300 underline ml-1">Terms of Service</a> |
+    <a href="/privacy" class="hover:text-slate-300 underline ml-1">Privacy Policy</a>
+  </div>
+</footer>

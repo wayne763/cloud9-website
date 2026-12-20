@@ -1,0 +1,224 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const coreServices = [
+  {
+    title: 'Mobile-Friendly Websites',
+    href: '/websites',
+    description:
+      'Turn travelers from lookers into bookers. All-inclusive monthly pricing with unlimited updates, SSL encryption, yearly domain name, and backups every 3 hours.',
+    bullets: [
+      'SEO optimized for Google & Bing',
+      'Unlimited text, image & layout updates',
+      'Domain fee & high-speed hosting included',
+      'Full Online Booking Engine integration',
+    ],
+  },
+  {
+    title: 'Booking Engine',
+    href: '/pms/booking-engine',
+    description:
+      'Get confirmed commission-free bookings directly from your website 24/7—even while you sleep.',
+    bullets: [
+      'Real-time availability & instant reservations',
+      'Seamless booking from phones, tablets & desktops',
+      'Automated guest confirmation emails',
+      'Instant sync with Channel & Front Desk Managers',
+    ],
+  },
+  {
+    title: 'Channel Manager',
+    href: '/pms/channel-manager',
+    description:
+      'Keep bookings, rates, and availability automatically synced across Booking.com, Expedia, Travelocity, and your own website.',
+    bullets: [
+      'Eliminate double bookings automatically',
+      'Expand reach across major & niche OTAs',
+      'Close off OTA inventory during peak seasons',
+      '"Use them when you need them, ditch them when you don\'t"',
+    ],
+  },
+  {
+    title: 'Front Desk Manager',
+    href: '/pms/front-desk-manager',
+    description:
+      'Streamline daily operations with an intuitive browser-based dashboard built for independent properties.',
+    bullets: [
+      'Fast phone & walk-in booking entry',
+      'Color-coded Paid, Checked-In & Checked-Out status',
+      'One-click invoice printing or emailing',
+      'Automatic Guest Database for repeat visitors',
+    ],
+  },
+];
+
+const testimonials = [
+  {
+    quote:
+      'Cloud 9 gives us outstanding customer support and we save a lot of money on commissions that we would otherwise be paying to the Online Travel Agencies.',
+    author: 'Barbara',
+    property: 'Owner, Goldenwood Lodge — Golden, BC',
+  },
+  {
+    quote:
+      'I would not hesitate to recommend Cloud 9 to any bed and breakfast operator.',
+    author: 'Ahmed Glodjo',
+    property: "Owner, A Day's Dream B&B — Peachland, BC",
+  },
+  {
+    quote:
+      'The Cloud 9 system saves us a huge amount of time every month. Customer support is always there for us.',
+    author: 'Laurinda',
+    property: 'Owner, Boyce Gyro Beach Lodge — Kelowna, BC',
+  },
+  {
+    quote:
+      'The Cloud 9 system makes it easy to manage all of our bookings including those from Booking.com and Expedia. We don’t worry about double bookings anymore.',
+    author: 'Maggie',
+    property: 'Owner, Monashee Lodge Motel — Revelstoke, BC',
+  },
+];
+---
+
+<BaseLayout title="Cloud 9 Business Apps | Online Booking Engines, PMS & Websites">
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-sky-900 via-sky-800 to-slate-900 text-white py-20 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <span class="inline-block bg-sky-700/60 text-sky-200 text-xs font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5">
+        Online Booking Engines • Front Desk Systems • Channel Managers
+      </span>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+        Property Management Systems & Websites Built to Convert
+      </h1>
+      <p class="text-lg md:text-xl text-sky-100 max-w-3xl mx-auto mb-10 leading-relaxed">
+        State-of-the-art web-based tools that are simple to use and save you tons of time—all with free setup, free training, and unlimited support.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a
+          href="/contact"
+          class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-8 py-4 rounded-xl text-lg shadow-lg transition"
+        >
+          Get a Free Consultation or Demo
+        </a>
+        <a
+          href="tel:+15874873672"
+          class="bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold px-8 py-4 rounded-xl text-lg transition"
+        >
+          Call (587) 487-3672
+        </a>
+      </div>
+
+      <!-- Trust Bar -->
+      <div class="mt-14 pt-8 border-t border-white/15 grid grid-cols-2 md:grid-cols-4 gap-4 text-sm text-sky-100 font-medium">
+        <div>✓ We set everything up for you</div>
+        <div>✓ Unlimited help & support</div>
+        <div>✓ We update it all as needed</div>
+        <div>✓ All you need is a web browser</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Services Grid -->
+  <section class="max-w-7xl mx-auto px-6 py-20">
+    <div class="text-center max-w-3xl mx-auto mb-14">
+      <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+        Everything You Need to Convert Web Traffic Into Guests
+      </h2>
+      <p class="text-slate-600 text-lg">
+        Integrated hospitality tools designed for independent hotels, motels, lodges, and B&Bs.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      {coreServices.map((service) => (
+        <div class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <h3 class="text-2xl font-bold text-slate-900 mb-3">{service.title}</h3>
+            <p class="text-slate-600 mb-6 leading-relaxed">{service.description}</p>
+            <ul class="space-y-2.5 mb-8">
+              {service.bullets.map((item) => (
+                <li class="flex items-start gap-2.5 text-sm text-slate-700">
+                  <span class="text-emerald-600 font-bold">✔</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <a
+              href={service.href}
+              class="inline-flex items-center font-semibold text-sky-700 hover:text-sky-800"
+            >
+              Learn More &rarr;
+            </a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Google Business Listing Support -->
+  <section class="bg-sky-50 border-y border-sky-100 py-16 px-6">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+      <div class="max-w-2xl">
+        <span class="text-xs font-bold uppercase tracking-wider text-sky-700">Other Services</span>
+        <h2 class="text-3xl font-bold text-slate-900 mt-1 mb-4">Google Business Listing Support</h2>
+        <p class="text-slate-700 leading-relaxed">
+          Regardless of how travelers first hear about your property, most arrive at your Google Listing before booking. We claim, configure, and optimize your Google profile to drive maximum traffic straight to your website and commission-free Online Booking Engine.
+        </p>
+      </div>
+      <div class="shrink-0">
+        <a
+          href="/contact"
+          class="inline-block bg-sky-700 hover:bg-sky-800 text-white font-semibold px-6 py-3.5 rounded-xl shadow transition"
+        >
+          Optimize My Listing
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="max-w-7xl mx-auto px-6 py-20">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <h2 class="text-3xl font-bold text-slate-900 mb-3">Trusted by Independent Property Owners</h2>
+      <p class="text-slate-600">See how lodges, motels, and B&Bs save time and OTA commissions with Cloud 9.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      {testimonials.map((t) => (
+        <blockquote class="bg-white border border-slate-200 rounded-2xl p-7 shadow-sm">
+          <p class="text-slate-700 italic mb-5 leading-relaxed">"{t.quote}"</p>
+          <footer class="text-sm">
+            <strong class="text-slate-900 font-semibold">{t.author}</strong>
+            <span class="text-slate-500 block">{t.property}</span>
+          </footer>
+        </blockquote>
+      ))}
+    </div>
+  </section>
+
+  <!-- No-Contract Guarantee CTA -->
+  <section class="max-w-5xl mx-auto px-6 pb-8">
+    <div class="bg-slate-900 text-white rounded-3xl p-10 md:p-14 text-center shadow-xl">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">The Right Choice — Zero Contracts, Zero Risk</h2>
+      <p class="text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed">
+        We set everything up at no cost to you and train your team for free. Most importantly, we never lock you into a contract—you are free to leave at any time with zero penalties. We earn your business every single month.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a
+          href="/contact"
+          class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold px-8 py-4 rounded-xl transition"
+        >
+          Let's Talk! It's Free | No Commitment
+        </a>
+        <a
+          href="tel:+15874873672"
+          class="border border-slate-600 hover:border-slate-400 text-white font-semibold px-8 py-4 rounded-xl transition"
+        >
+          (587) 487-3672
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
